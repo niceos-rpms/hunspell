@@ -1,0 +1,64 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "hunspell",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "1.7.2-1",
+        "old": "1.7.2-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "hunspell",
+        "old": "hunspell"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "1.7.2",
+        "old": "1.7.2"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 2,
+      "old_total": 2,
+      "removed": [],
+      "unchanged": [
+        "dictionaries-1.0.tar.gz",
+        "hunspell-1.7.2.tar.gz"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "df70a3c6f6115d13ff245bba82c4cd6d8f0fdddf767f3e40bd44390825118686",
+      "exists_in_core": true,
+      "new_sha256": "df70a3c6f6115d13ff245bba82c4cd6d8f0fdddf767f3e40bd44390825118686",
+      "old_lock_sha256": "df70a3c6f6115d13ff245bba82c4cd6d8f0fdddf767f3e40bd44390825118686"
+    },
+    "spec_file": "hunspell.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "hunspell",
+  "run_id": "20260427T175349Z"
+}

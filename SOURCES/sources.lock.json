@@ -1,0 +1,54 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 2,
+    "total": 2
+  },
+  "items": [
+    {
+      "dst_name": "hunspell-1.7.2.tar.gz",
+      "gost12": "4614d5ace167b90e953aa3e61c5f68433cdd44e6f3cd0bd60f5b65d844a5fac1",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "hunspell-1.7.2.tar.gz",
+      "remote_url": "https://github.com/hunspell/hunspell/releases/download/v1.7.2/hunspell-1.7.2.tar.gz",
+      "sha256": "11ddfa39afe28c28539fe65fc4f1592d410c1e9b6dd7d8a91ca25d85e9ec65b8",
+      "size": 1536202,
+      "token": "https://github.com/hunspell/hunspell/releases/download/v1.7.2/hunspell-1.7.2.tar.gz",
+      "wanted": "hunspell-1.7.2.tar.gz"
+    },
+    {
+      "dst_name": "dictionaries-1.0.tar.gz",
+      "gost12": "dae5ce70549042e091467d6874aa796e48c837556293df56f4239609ebf292b6",
+      "index": 1,
+      "kind": "Source",
+      "pool_path": "dictionaries-1.0.tar.gz",
+      "remote_url": null,
+      "sha256": "62ec9100d67299a86e2f6898ffe85e1a33526b75df9e66a9d079ed969b86d775",
+      "size": 989966,
+      "token": "dictionaries-1.0.tar.gz",
+      "wanted": "dictionaries-1.0.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "hunspell",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.7.2-1",
+    "name": "hunspell",
+    "release": "1",
+    "version": "1.7.2"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "hunspell.spec",
+    "gost12": "97ec1d18bf77f76c7fb14772109317c9b89140d6de3eb359d349bc5a47728025",
+    "preprocessed_sha256": "6cb97ae150e21b0f8d69be4625d322d6131c92b63ab748b2848d8baeba8cfbc5",
+    "sha256": "df70a3c6f6115d13ff245bba82c4cd6d8f0fdddf767f3e40bd44390825118686"
+  }
+}
