@@ -1,5 +1,5 @@
 Name:           hunspell
-Version:        1.7.2
+Version:        1.7.3
 Release:        1%{?dist}
 
 Summary:        Spell checker, morphological analyzer and dictionary tools
@@ -25,6 +25,8 @@ BuildRequires:  ncurses-devel
 BuildRequires:  perl
 BuildRequires:  pkg-config
 BuildRequires:  texinfo
+BuildRequires:  gcc-c++
+BuildRequires:  libstdc++-devel
 
 Requires:       gettext
 Requires:       ncurses
@@ -93,5 +95,10 @@ install -m 0644 dictionaries/*.dic %{buildroot}%{_datadir}/%{name}
 %{_libdir}/pkgconfig/%{name}.pc
 
 %changelog
+* Sun May 24 2026 NiceOS Team <support@niceos.ru> - 1.7.3-1
+- Upstream 1.7.3 is a patch release with crash and memory-safety fixes, bounds-check hardening, and small API additions.
+- Upstream 1.7.3 — патч-релиз с исправлениями падений и ошибок безопасности памяти, усилением проверок границ и небольшими API-добавлениями.
+
+
 * Mon Jan 12 2026 NiceOS Team <niceos@ncsgp.ru> - 1.7.2-1
 - Initial build for NiceOS (Первая сборка для НАЙС.ОС)
