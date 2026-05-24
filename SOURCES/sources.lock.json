@@ -6,16 +6,16 @@
   },
   "items": [
     {
-      "dst_name": "hunspell-1.7.2.tar.gz",
-      "gost12": "4614d5ace167b90e953aa3e61c5f68433cdd44e6f3cd0bd60f5b65d844a5fac1",
+      "dst_name": "hunspell-1.7.3.tar.gz",
+      "gost12": "a20d1dbb6a1cbecb22668a9ad85382a20904245a456960490b137b13114aeed5",
       "index": 0,
       "kind": "Source",
-      "pool_path": "hunspell-1.7.2.tar.gz",
-      "remote_url": "https://github.com/hunspell/hunspell/releases/download/v1.7.2/hunspell-1.7.2.tar.gz",
-      "sha256": "11ddfa39afe28c28539fe65fc4f1592d410c1e9b6dd7d8a91ca25d85e9ec65b8",
-      "size": 1536202,
-      "token": "https://github.com/hunspell/hunspell/releases/download/v1.7.2/hunspell-1.7.2.tar.gz",
-      "wanted": "hunspell-1.7.2.tar.gz"
+      "pool_path": "hunspell-1.7.3.tar.gz",
+      "remote_url": "https://github.com/hunspell/hunspell/releases/download/v1.7.3/hunspell-1.7.3.tar.gz",
+      "sha256": "433274dac0619cb00c2e18b43a3dd3a9d50da5b5613fa9b5c21781e35dd76bc1",
+      "size": 1605476,
+      "token": "https://github.com/hunspell/hunspell/releases/download/v1.7.3/hunspell-1.7.3.tar.gz",
+      "wanted": "hunspell-1.7.3.tar.gz"
     },
     {
       "dst_name": "dictionaries-1.0.tar.gz",
@@ -38,7 +38,7 @@
     "evr": "1.7.3-1",
     "name": "hunspell",
     "release": "1",
-    "version": "1.7.2"
+    "version": "1.7.3"
   },
   "rpmspec_context": {
     "defines": [],
@@ -47,8 +47,8 @@
   },
   "spec": {
     "file": "hunspell.spec",
-    "gost12": "97ec1d18bf77f76c7fb14772109317c9b89140d6de3eb359d349bc5a47728025",
-    "preprocessed_sha256": "6cb97ae150e21b0f8d69be4625d322d6131c92b63ab748b2848d8baeba8cfbc5",
-    "sha256": "df70a3c6f6115d13ff245bba82c4cd6d8f0fdddf767f3e40bd44390825118686"
+    "gost12": "746693634aa59db71e912223876bc388c85c705e032e882969415277b129c355",
+    "preprocessed_sha256": "b64e461b4efb8f50078db7f6d166f3616ac097a91954853f85324811727dd902",
+    "sha256": "7886260d47fbacdb763c01d75d1c9d995cb82b26e44afe32b333dcdc8f8d74a1"
   }
 }

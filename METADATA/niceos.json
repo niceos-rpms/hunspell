@@ -10,7 +10,9 @@
     "BuildRequires": [
       "autoconf",
       "automake",
+      "gcc-c++",
       "gettext",
+      "libstdc++-devel",
       "libtool",
       "ncurses-devel",
       "perl",
@@ -19,7 +21,7 @@
     ],
     "Requires": [
       "gettext",
-      "hunspell = 1.7.2-1",
+      "hunspell = 1.7.3-1",
       "ncurses",
       "perl-libintl"
     ]
@@ -30,7 +32,7 @@
     "version": "4.0"
   },
   "identifiers": {
-    "purl_rpm": "pkg:rpm/hunspell@1.7.2-1"
+    "purl_rpm": "pkg:rpm/hunspell@1.7.3-1"
   },
   "language_ecosystems": {
     "pypi": {
@@ -40,13 +42,13 @@
     }
   },
   "last_diff_summary": {
-    "has_changes": false,
-    "sources_added": 0,
+    "has_changes": true,
+    "sources_added": 1,
     "sources_changed_same_name": 0,
-    "sources_removed": 0,
-    "spec_changed": false
+    "sources_removed": 1,
+    "spec_changed": true
   },
-  "lock_sha256": "a326c211ea8ea5deb6be13e9053e45f55a765f8d7f01705964e1e18b12ff3682",
+  "lock_sha256": "743b8370d30a5122dee36dc41ff3682e6e8f4ff58d56605f975c1e212a2c7e96",
   "metadata_format": 2,
   "package_dir": "hunspell",
   "package_dir_policy": "spec-basename",
@@ -68,16 +70,16 @@
   "sources": {
     "items": [
       {
-        "dst_name": "hunspell-1.7.2.tar.gz",
-        "gost12": "4614d5ace167b90e953aa3e61c5f68433cdd44e6f3cd0bd60f5b65d844a5fac1",
+        "dst_name": "hunspell-1.7.3.tar.gz",
+        "gost12": "a20d1dbb6a1cbecb22668a9ad85382a20904245a456960490b137b13114aeed5",
         "index": 0,
         "kind": "Source",
-        "pool_path": "hunspell-1.7.2.tar.gz",
-        "remote_url": "https://github.com/hunspell/hunspell/releases/download/v1.7.2/hunspell-1.7.2.tar.gz",
-        "sha256": "11ddfa39afe28c28539fe65fc4f1592d410c1e9b6dd7d8a91ca25d85e9ec65b8",
-        "size": 1536202,
-        "token": "https://github.com/hunspell/hunspell/releases/download/v1.7.2/hunspell-1.7.2.tar.gz",
-        "wanted": "hunspell-1.7.2.tar.gz"
+        "pool_path": "hunspell-1.7.3.tar.gz",
+        "remote_url": "https://github.com/hunspell/hunspell/releases/download/v1.7.3/hunspell-1.7.3.tar.gz",
+        "sha256": "433274dac0619cb00c2e18b43a3dd3a9d50da5b5613fa9b5c21781e35dd76bc1",
+        "size": 1605476,
+        "token": "https://github.com/hunspell/hunspell/releases/download/v1.7.3/hunspell-1.7.3.tar.gz",
+        "wanted": "hunspell-1.7.3.tar.gz"
       },
       {
         "dst_name": "dictionaries-1.0.tar.gz",
@@ -98,16 +100,16 @@
   },
   "spec": {
     "epoch": null,
-    "evr": "1.7.2-1",
-    "gost12": "97ec1d18bf77f76c7fb14772109317c9b89140d6de3eb359d349bc5a47728025",
+    "evr": "1.7.3-1",
+    "gost12": "746693634aa59db71e912223876bc388c85c705e032e882969415277b129c355",
     "license": "LGPL-2.1-or-later OR GPL-2.0-or-later OR MPL-1.1",
     "name_tag": "hunspell",
-    "preprocessed_sha256": "6cb97ae150e21b0f8d69be4625d322d6131c92b63ab748b2848d8baeba8cfbc5",
+    "preprocessed_sha256": "b64e461b4efb8f50078db7f6d166f3616ac097a91954853f85324811727dd902",
     "release": "1",
-    "sha256": "df70a3c6f6115d13ff245bba82c4cd6d8f0fdddf767f3e40bd44390825118686",
+    "sha256": "7886260d47fbacdb763c01d75d1c9d995cb82b26e44afe32b333dcdc8f8d74a1",
     "summary": "Spell checker, morphological analyzer and dictionary tools",
     "url": "https://github.com/hunspell/hunspell",
-    "version": "1.7.2"
+    "version": "1.7.3"
   },
   "upstream_hints": {
     "github": [

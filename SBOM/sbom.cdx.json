@@ -23,29 +23,29 @@
         },
         {
           "name": "niceos:evr",
-          "value": "1.7.2-1"
+          "value": "1.7.3-1"
         },
         {
           "name": "niceos:spec_sha256",
-          "value": "df70a3c6f6115d13ff245bba82c4cd6d8f0fdddf767f3e40bd44390825118686"
+          "value": "7886260d47fbacdb763c01d75d1c9d995cb82b26e44afe32b333dcdc8f8d74a1"
         },
         {
           "name": "niceos:lock_sha256",
-          "value": "a326c211ea8ea5deb6be13e9053e45f55a765f8d7f01705964e1e18b12ff3682"
+          "value": "743b8370d30a5122dee36dc41ff3682e6e8f4ff58d56605f975c1e212a2c7e96"
         }
       ],
-      "purl": "pkg:rpm/hunspell@1.7.2-1",
+      "purl": "pkg:rpm/hunspell@1.7.3-1",
       "type": "library",
-      "version": "1.7.2-1"
+      "version": "1.7.3-1"
     },
     {
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "11ddfa39afe28c28539fe65fc4f1592d410c1e9b6dd7d8a91ca25d85e9ec65b8"
+          "content": "433274dac0619cb00c2e18b43a3dd3a9d50da5b5613fa9b5c21781e35dd76bc1"
         }
       ],
-      "name": "hunspell-1.7.2.tar.gz",
+      "name": "hunspell-1.7.3.tar.gz",
       "properties": [
         {
           "name": "niceos:source_kind",
@@ -57,11 +57,11 @@
         },
         {
           "name": "niceos:source_token",
-          "value": "https://github.com/hunspell/hunspell/releases/download/v1.7.2/hunspell-1.7.2.tar.gz"
+          "value": "https://github.com/hunspell/hunspell/releases/download/v1.7.3/hunspell-1.7.3.tar.gz"
         },
         {
           "name": "niceos:pool_path",
-          "value": "hunspell-1.7.2.tar.gz"
+          "value": "hunspell-1.7.3.tar.gz"
         }
       ],
       "type": "file"
@@ -118,20 +118,20 @@
         },
         {
           "name": "niceos:evr",
-          "value": "1.7.2-1"
+          "value": "1.7.3-1"
         },
         {
           "name": "niceos:spec_sha256",
-          "value": "df70a3c6f6115d13ff245bba82c4cd6d8f0fdddf767f3e40bd44390825118686"
+          "value": "7886260d47fbacdb763c01d75d1c9d995cb82b26e44afe32b333dcdc8f8d74a1"
         },
         {
           "name": "niceos:lock_sha256",
-          "value": "a326c211ea8ea5deb6be13e9053e45f55a765f8d7f01705964e1e18b12ff3682"
+          "value": "743b8370d30a5122dee36dc41ff3682e6e8f4ff58d56605f975c1e212a2c7e96"
         }
       ],
-      "purl": "pkg:rpm/hunspell@1.7.2-1",
+      "purl": "pkg:rpm/hunspell@1.7.3-1",
       "type": "library",
-      "version": "1.7.2-1"
+      "version": "1.7.3-1"
     },
     "tools": [
       {
