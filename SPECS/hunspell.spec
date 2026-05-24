@@ -1,5 +1,5 @@
 Name:           hunspell
-Version:        1.7.2
+Version:        1.7.3
 Release:        1%{?dist}
 
 Summary:        Spell checker, morphological analyzer and dictionary tools
@@ -93,5 +93,16 @@ install -m 0644 dictionaries/*.dic %{buildroot}%{_datadir}/%{name}
 %{_libdir}/pkgconfig/%{name}.pc
 
 %changelog
+* Sun May 24 2026 NiceOS Team <support@niceos.ru> - 1.7.3-1
+- EN: Update hunspell to 1.7.3.
+- Upstream 1.7.3 is a patch release with crash and memory-safety fixes, bounds-check hardening, and small API additions.
+- No explicit ABI break or dependency change is documented upstream.
+- Rebuild and smoke-test in a clean NiceOS buildroot.
+- RU: Обновить hunspell до 1.7.3.
+- Upstream 1.7.3 — патч-релиз с исправлениями падений и ошибок безопасности памяти, усилением проверок границ и небольшими API-добавлениями.
+- Явных ABI-ломающих изменений или изменений зависимостей upstream не описывает.
+- Нужны пересборка и smoke-тесты в чистом buildroot NiceOS.
+
+
 * Mon Jan 12 2026 NiceOS Team <niceos@ncsgp.ru> - 1.7.2-1
 - Initial build for NiceOS (Первая сборка для НАЙС.ОС)
